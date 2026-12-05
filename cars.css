@@ -1,0 +1,389 @@
+/* AutoHub Cars page - standalone stylesheet (does not depend on style.css) */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+    color: #0d1b2a;
+    background: #0b1c30;
+}
+
+.cars-page {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0 auto;
+    background: #ffffff;
+}
+
+.site-header {
+    width: 100%;
+    min-height: 82px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 16px clamp(18px, 4.5vw, 64px);
+    background: #0b1c30;
+    color: #ffffff;
+}
+
+.brand {
+    flex: 0 0 auto;
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.brand span,
+.site-footer h3 span {
+    color: #2389f5;
+}
+
+.main-nav,
+.footer-nav,
+.social-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.main-nav a,
+.footer-nav a,
+.social-links a {
+    color: #ffffff;
+    font-size: 16px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"],
+.footer-nav a:hover,
+.social-links a:hover {
+    color: #2389f5;
+}
+
+.quote-button {
+    flex: 0 0 auto;
+    padding: 13px 20px;
+    border-radius: 8px;
+    background: #1976df;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.quote-button:hover {
+    background: #075bb5;
+}
+
+.cars-hero {
+    min-height: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px 6%;
+    text-align: center;
+    color: #ffffff;
+    background: linear-gradient(135deg, #07172a 0%, #102b49 55%, #0b1c30 100%);
+}
+
+.hero-tag,
+.section-tag {
+    margin: 0 0 12px;
+    color: #2389f5;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.cars-hero h1 {
+    margin: 0 0 10px;
+    font-size: clamp(36px, 5vw, 52px);
+    line-height: 1.1;
+}
+
+.cars-hero h1 span {
+    color: #2389f5;
+}
+
+.hero-description {
+    margin: 0;
+    color: #e5edf7;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.listing-section {
+    width: 100%;
+    padding: 55px clamp(18px, 5vw, 72px) 40px;
+    background: #f7f9fc;
+}
+
+.listing-heading {
+    max-width: 760px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.listing-heading h2 {
+    margin: 0 0 8px;
+    color: #0b1c30;
+    font-size: clamp(27px, 3vw, 34px);
+}
+
+.section-intro {
+    margin: 0;
+    color: #53657a;
+    line-height: 1.6;
+}
+
+.listing-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.listing-card {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #dce2e9;
+    border-radius: 12px;
+    background: #ffffff;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.listing-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(11, 28, 48, 0.12);
+}
+
+.listing-card img {
+    display: block;
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+    background: #e8edf3;
+}
+
+.car-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 17px;
+}
+
+.car-info h3 {
+    min-height: 44px;
+    margin: 0 0 8px;
+    color: #0b1c30;
+    font-size: 18px;
+    line-height: 1.35;
+}
+
+.car-price {
+    margin: 0 0 9px;
+    color: #0967ce;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.car-meta {
+    margin: 0 0 17px;
+    color: #53657a;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.details-button {
+    margin-top: auto;
+    padding: 10px 17px;
+    border: 0;
+    border-radius: 7px;
+    background: #1976df;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    opacity: 0.75;
+    cursor: not-allowed;
+}
+
+.listing-note {
+    max-width: 1300px;
+    margin: 28px auto 0;
+    color: #718096;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.cars-cta {
+    padding: 38px 18px;
+    color: #ffffff;
+    text-align: center;
+    background: linear-gradient(135deg, #0b1c30 0%, #123d68 55%, #0b1c30 100%);
+}
+
+.cars-cta h2 {
+    margin: 0 0 8px;
+    font-size: 28px;
+}
+
+.cars-cta p {
+    margin: 0 0 18px;
+    line-height: 1.6;
+}
+
+.cars-cta a {
+    display: inline-block;
+    padding: 10px 28px;
+    border: 1px solid #ffffff;
+    border-radius: 7px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.cars-cta a:hover {
+    background: #ffffff;
+    color: #0b1c30;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 22px clamp(18px, 5vw, 72px);
+    background: #07172a;
+    color: #ffffff;
+}
+
+.site-footer h3 {
+    margin: 0;
+    font-size: 23px;
+}
+
+.footer-nav,
+.social-links {
+    gap: 18px;
+}
+
+.footer-nav a,
+.social-links a {
+    font-size: 14px;
+}
+
+@media (max-width: 1050px) {
+    .listing-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .site-header {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 700px) {
+    .site-header {
+        flex-direction: column;
+        gap: 16px;
+        padding: 20px 16px;
+    }
+
+    .brand {
+        font-size: 29px;
+    }
+
+    .main-nav {
+        width: 100%;
+        gap: 12px 20px;
+    }
+
+    .main-nav a {
+        font-size: 15px;
+    }
+
+    .quote-button {
+        padding: 11px 18px;
+    }
+
+    .cars-hero {
+        min-height: 230px;
+        padding: 38px 18px;
+    }
+
+    .hero-tag,
+    .section-tag {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .listing-section {
+        padding: 38px 16px 30px;
+    }
+
+    .listing-heading {
+        margin-bottom: 25px;
+    }
+
+    .listing-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+        max-width: 440px;
+    }
+
+    .listing-card img {
+        height: 220px;
+    }
+
+    .car-info h3 {
+        min-height: 0;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .footer-nav {
+        gap: 12px 18px;
+    }
+}
+
+@media (max-width: 360px) {
+    .main-nav {
+        gap: 10px 14px;
+    }
+
+    .listing-card img {
+        height: 190px;
+    }
+}
